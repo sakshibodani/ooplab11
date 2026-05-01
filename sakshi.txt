@@ -1,0 +1,7 @@
+student name: sakshi
+Student id: 3044
+total credits: 12
+ - PF Theory
+ - PF lAB
+ - Oop theory
+ - oop lab
